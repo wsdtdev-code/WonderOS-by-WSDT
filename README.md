@@ -1,7 +1,7 @@
 Hi! this is my creative OS project, WonderOS.
 its secure, creative, and 100% safe to use!
 versions older than 4.4 are done with plain C++
-while 4.4 and above uses VB.NET
+while 4.4 and above uses VB with bare-metal translator.
 WonderOS can work on windows as a simulator and can work on a computer due to the bootloader!
 all OSes depend on thingsto work, like Windows MacOS, Linux, and more!
 How to run:
