@@ -19,5 +19,6 @@ if it is the Bare Metal version:
 2. run Setup.exe
 3. let it install and boot
 please enjoy!
+
 note: We also have an open-source OS named OpenOS comming soon!
 support at wsdtdev@gmail.com
